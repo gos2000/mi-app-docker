@@ -1,1 +1,3 @@
 ./secrets/*
+/secrets/secrets.md
+/.vscode/settings.json
